@@ -1,0 +1,26 @@
+{
+  "name": "personal-finance-webapp",
+  "version": "1.0.0",
+  "description": "Personal Finance Management Web Application",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "db:init": "node backend/database/init_db.js",
+    "db:migrate": "node backend/database/migrate_user_columns.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "sqlite3": "^5.1.6",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["finance", "budget", "expense-tracker"],
+  "author": "Your Name",
+  "license": "MIT"
+}
